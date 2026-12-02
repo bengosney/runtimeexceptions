@@ -10,7 +10,7 @@
   "license": "GPL-3.0",
   "description": "Better cross sport tracking",
   "dependencies": {
-    "@tailwindcss/cli": "^4.1.7",
+    "@tailwindcss/cli": "^4.3.5",
     "tailwindcss": "^4.1.7"
   },
   "devDependencies": {
